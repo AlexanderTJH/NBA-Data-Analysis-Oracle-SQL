@@ -170,7 +170,7 @@ The notebook performs the following steps:
 ## Configuration files: `.env` and `.env.example`
 
 - `.env.example` is a **template** showing which variables are needed.
-- `.env` is for **your local machine only** and should **not** be committed, you should take `.env.example`as a reference and rename it to `.env`.
+- You should take `.env.example`as a reference and rename it to `.env`.
 
 ---
 
